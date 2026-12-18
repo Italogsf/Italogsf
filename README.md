@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:8b1a2b&height=220&section=header&text=Italo%20Gabriel&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%C2%B7%20ARTIFICIAL%20INTELLIGENCE%20%C2%B7%20AUTOMATION&descSize=15&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:8b1a2b&height=220&section=header&text=Italo%20Gabriel&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=COMMERCIAL%20SOFTWARE%20ENGINEERING%20%C2%B7%20ARTIFICIAL%20INTELLIGENCE%20%C2%B7%20AUTOMATION&descSize=15&descAlignY=58" width="100%" />
 
 ### Commercial Software Engineering Student · Artificial Intelligence · Automation
 
